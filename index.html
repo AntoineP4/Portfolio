@@ -2098,10 +2098,11 @@
                   ];
                   break;
               case 'musclesrockets':
-                  projectLinks = [
-                      { label: tSite.projectViewer.links.trailer, url: 'https://youtu.be/cdR5du5tKaw', type: 'youtube' },
-                      { label: tSite.projectViewer.links.walkthrough, url: 'https://youtu.be/Rc5iw1KlldQ', type: 'youtube' }
-                  ];
+                 projectLinks = [
+                     { label: tSite.projectViewer.links.trailer, url: 'https://youtu.be/cdR5du5tKaw', type: 'youtube' },
+                     { label: tSite.projectViewer.links.walkthrough, url: 'https://youtu.be/Rc5iw1KlldQ', type: 'youtube' }, // <-- sans cette virgule, le JS plante
+                     { label: tSite.projectViewer.links.itch, url: 'https://bartinbax.itch.io/musclesrockets', type: 'external' }
+                 ];
                   break;
               case 'screenshakelab':
                   projectLinks = [
