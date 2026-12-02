@@ -24,7 +24,7 @@ const translations = {
             },
             accueil: {
                 heroTitle: "ANTOINE PEZZULO",
-                heroSubtitle: "Game Designer en formation",
+                heroSubtitle: "GAME & LEVEL DESIGNER",
                 status: "Disponible pour un stage à partir du 1er février 2027",
                 blobWelcome: "Bonjour à vous et bienvenue sur le site d’Antoine, bonne visite !",
                 blobAngry: "Antoine m’avait juste mis là pour dire bonjour… et voilà ce qui arrive à chaque fois.",
@@ -333,7 +333,7 @@ const translations = {
             },
             accueil: {
                 heroTitle: "ANTOINE PEZZULO",
-                heroSubtitle: "Game Designer in training",
+                heroSubtitle: "GAME & LEVEL DESIGNER",
                 status: "Available for an internship starting on 1 February 2027",
                 blobWelcome: "Hello and welcome to Antoine's website, enjoy your visit!",
                 blobAngry: "Antoine just put me here to say hello... and this is what happens every time.",
